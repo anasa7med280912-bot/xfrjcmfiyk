@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickClarify — Clear Answers & Practical Checklists</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.25rem;
+      position: sticky;
+      top: 0;
+    }
+    .nav {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 1.15rem; color: var(--accent); text-decoration: none; }
+    .nav-links a {
+      margin-left: 1rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .container { max-width: 900px; margin: 2rem auto; padding: 0 1.25rem; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .hero h1 { margin: 0 0 0.5rem; font-size: 1.75rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+    .card h2 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+    .info-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 2rem 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="#">QuickClarify</a>
+      <nav class="nav-links">
+        <a href="#guides">Guides</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Straightforward answers without the fluff</h1>
+      <p>Practical guides, checklists, and everyday tips written to solve real questions quickly on any device.</p>
+    </section>
+
+    <section id="guides" class="grid">
+      <article class="card">
+        <h2>Starter Guide #1</h2>
+        <p>Write a clear, step-by-step solution to one specific problem your target readers search for.</p>
+      </article>
+      <article class="card">
+        <h2>Starter Guide #2</h2>
+        <p>Compare two common options side by side so a reader can make a confident decision fast.</p>
+      </article>
+      <article class="card">
+        <h2>Starter Guide #3</h2>
+        <p>Include a practical checklist or worked example that makes the page genuinely useful.</p>
+      </article>
+    </section>
+
+    <section id="about" class="info-section">
+      <h2>About This Site</h2>
+      <p>QuickClarify publishes clear, original guides and practical checklists focused on everyday problem-solving.</p>
+    </section>
+
+    <section id="contact" class="info-section">
+      <h2>Contact</h2>
+      <p>Questions or feedback? Reach out at <a href="mailto:hello@example.com">hello@example.com</a>.</p>
+    </section>
+
+    <section id="privacy" class="info-section">
+      <h2>Privacy Policy</h2>
+      <p>We respect visitor privacy. If display ads or analytics are enabled later, cookies may be used according to applicable policies.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 QuickClarify. All rights reserved.</p>
+  </footer>
+</body>
+</html>
